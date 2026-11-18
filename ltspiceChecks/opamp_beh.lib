@@ -1,0 +1,14 @@
+* Behavioural rail-to-rail op-amp (placeholder until a real part is chosen)
+* pins: In+ In- V+ V- OUT  (same order as the LTspice opamp2 symbol)
+* A0 = 100 dB, GBW = 1 MHz, slew ~0.6 V/us, output clamps ~40 mV inside the supply rails
+.subckt OPAMP_BEH inp inn vp vn out
+B1 g 0 V=max(min(1e5*(V(inp)-V(inn)), 1e4), -1e4)
+R1 g o2 1Meg
+C1 o2 0 15.915n
+D1 o2 vh DCL
+Vh vp vh 40m
+D2 vl o2 DCL
+Vl vl vn 40m
+E1 out 0 o2 0 1
+.model DCL D(Is=1e-14 N=0.05)
+.ends OPAMP_BEH
