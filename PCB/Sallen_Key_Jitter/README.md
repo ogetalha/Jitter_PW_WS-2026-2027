@@ -84,12 +84,7 @@ Clearance 0.25 mm · track width 0.3 mm signal / 0.5 mm VDD+GND · via 0.3/0.6 m
 ## Manufacturing notes
 
 - Gerbers in mm (4:4); drill in inch (2:5), **referenced to the relative origin** (bottom-left board corner), same as the Gerbers and the CPL. 13 header holes 1.1 mm (0.64 mm square pins), 6 GND vias 0.3 mm.
-- **U1 needs rotation 270 in the CPL**: JLCPCB's SOIC-8 model is rotated 90° against the Altium footprint. Already set in the CPL; always check pin 1 in JLCPCB's placement preview.
 - Economic PCBA needs HASL or ENIG; with OSP JLCPCB only offers Standard PCBA (board enlarged to > 70 mm with edge rails).
-
-## Quote (24.11.2026)
-
-PCB $5.10 + Economic PCBA incl. parts $31.85 + DHL $23.40 − coupon $10.00 = **$50.35**, plus VAT and import duty (≈ €55–58 total). Estimated shipping 26.11.2026.
 
 ## Repository layout
 
