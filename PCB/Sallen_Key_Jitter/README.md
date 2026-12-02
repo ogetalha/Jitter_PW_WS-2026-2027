@@ -112,10 +112,6 @@ The Gerber and drill files in `fab/v1.0/` were parsed with gerbonara/shapely (in
 - **U1 needs rotation 270 in the CPL**: JLCPCB's SOIC-8 model is rotated 90° against the Altium footprint. Already set; always check pin 1 in JLCPCB's placement preview.
 - Economic PCBA needs HASL or ENIG; with OSP JLCPCB only offers Standard PCBA.
 
-## Quote (24.11.2026, before R9)
-
-PCB $5.10 + Economic PCBA incl. parts $31.85 + DHL $23.40 − coupon $10.00 = **$50.35**, plus VAT and import duty (≈ €55–58 total). R9 is the same part as R3/R7 (Basic), so it adds only a fraction of a cent per board and no loading fee.
-
 ## Repository layout
 
 | Path | Content |
