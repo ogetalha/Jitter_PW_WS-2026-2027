@@ -1,0 +1,14 @@
+Name,Description,Designator,Footprint,LibRef,Quantity,LCSC Part #,Value
+
+"GRM3195C1H104GA05D","50V 100nF null ±2% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS","C1, C2","C1206","CMP-001-00083-4","2","C907944","100nF"
+"CC0805KRX7R9BB104","50V 100nF X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS","C3","C0805","CMP-001-00084-2","1","C49678","100nF"
+"CL21A106KAYNNNE","25V 10uF X5R ?10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS","C4","C0805","CMP-001-00085-2","1","C15850","10µF"
+"HDR_1x2_2.54","Header 2","J1","HDR_1x2_2.54","CMP-002-00074-2","1","C124375",""
+"HDR_1x3_2.54","Header3","J2, JP1","HDR_1x3_2.54","CMP-002-00073-2","2","C124376",""
+"HDR_1x5_2.54","","J3","HDR_1x5_2.54-Footprint-1","CMP-00030-00004-4","1","C124379",""
+"CR0805-FX-3162ELF","125mW Thick Film Resistors ±100ppm/? ±1% 31.6kO 0805 Chip Resistor - Surface Mount ROHS","R1, R2","R0805","CMP-009-00180-5","2","C204406","31.6k"
+"0805W8F1002T5E","Fixed Resistor, Metal Glaze/Thick Film, 0.125W, 10000ohm, 150V, 1% +/-Tol, Surface Mount, 0805","R3, R7, R9","R0805","CMP-009-00181-2","3","C17414","10k"
+"0805W8F0000T5E","chip resistor 0O Jumper 1/8W 0805","R4","R0805","CMP-009-00182-2","1","C17477",""
+"0805W8F1003T5E","Fixed Resistor, Metal Glaze/Thick Film, 0.125W, 100000ohm, 150V, 1% +/-Tol, Surface Mount, 0805","R5, R6","R0805","CMP-009-00184-2","2","C149504","100k"
+"0805W8F1402T5E","125mW Thick Film Resistors 150V ±100ppm/? ±1% 14kO 0805 Chip Resistor - Surface Mount ROHS","R8","R0805","CMP-009-00186-5","1","C17464","14k"
+"MCP6002T-I/SN","Operational Amplifier, 2 Channels, 1 MHz, 0.6 V/us, 1.8 V to 6 V, 8 Pins, SOIC","U1","SOIC-SN8_L","CMP-031-00006-1","1","C7377",""
